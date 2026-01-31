@@ -1,0 +1,7 @@
+body {
+  background-image: url("background.jpg");
+  background-size: cover;      /* makes image cover full screen */
+  background-repeat: no-repeat;
+  background-position: center;
+}
+
